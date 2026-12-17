@@ -1,0 +1,146 @@
+:host {
+  --ink: #20312b;
+  --muted: #718078;
+  --line: #e2e8e3;
+  --surface: #fff;
+  --accent: #c3a36a;
+  --accent-soft: #f4eddf;
+  --accent-strong: #315746;
+
+  display: block;
+  min-height: 100vh;
+  color: var(--ink);
+}
+
+.page-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  min-height: 4.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 7vw;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--ink);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-decoration: none;
+
+  strong {
+    font-weight: 700;
+  }
+}
+
+.brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.55rem;
+  background: var(--accent-strong);
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+
+  span {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 50%;
+    background: #6a9b79;
+  }
+}
+
+main {
+  width: min(100% - 3rem, 1080px);
+  margin: 0 auto;
+  padding: clamp(3rem, 7vw, 5.5rem) 0 4rem;
+}
+
+.intro {
+  max-width: 650px;
+  margin-bottom: 2.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: #8e7449;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 5vw, 3.65rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.intro-copy {
+  max-width: 540px;
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(290px, 0.8fr);
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding: 1.25rem 7vw;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    padding: 0 1.25rem;
+  }
+
+  .availability {
+    font-size: 0;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    flex-direction: column;
+    padding: 1.25rem;
+  }
+}

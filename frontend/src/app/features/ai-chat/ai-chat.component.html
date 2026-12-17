@@ -1,0 +1,31 @@
+<section class="chat-container">
+  <div class="section-heading">
+    <span class="step-number">01</span>
+    <div>
+      <h2>Ask the assistant</h2>
+      <p>Get answers grounded in your hotel documents.</p>
+    </div>
+  </div>
+
+  <label for="assistant-question">Your question</label>
+  <textarea
+    id="assistant-question"
+    [(ngModel)]="question"
+    rows="4"
+    maxlength="2000"
+    placeholder="e.g. What is the cancellation policy?"
+    [disabled]="loading()"
+  ></textarea>
+
+  <button type="button" (click)="sendMessage()" [disabled]="loading() || !question.trim()">
+    {{ loading() ? 'Thinking...' : 'Ask a question' }}
+    <span aria-hidden="true">→</span>
+  </button>
+
+  <p *ngIf="error()" role="alert" class="error">{{ error() }}</p>
+
+  <section *ngIf="answer()" aria-live="polite" class="answer-card">
+    <h3>Assistant response</h3>
+    <p class="answer" [innerHTML]="formattedAnswer"></p>
+  </section>
+</section>

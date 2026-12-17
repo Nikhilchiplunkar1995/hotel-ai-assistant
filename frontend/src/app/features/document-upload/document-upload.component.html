@@ -1,0 +1,31 @@
+<section class="upload-container">
+  <div class="section-heading">
+    <span class="step-number">02</span>
+    <div>
+      <h2>Add hotel documents</h2>
+      <p>Upload a PDF policy or operating guide.</p>
+    </div>
+  </div>
+
+  <input
+    id="hotel-document"
+    class="file-input"
+    type="file"
+    accept="application/pdf,.pdf"
+    (change)="onFileSelected($event)"
+  />
+  <label for="hotel-document" class="file-picker">
+    <span class="upload-icon" aria-hidden="true">↑</span>
+    <span>
+      <strong>Select a PDF</strong>
+      <small>PDF documents only</small>
+    </span>
+  </label>
+
+  <p *ngIf="selectedFile" class="selected-file">{{ selectedFile.name }}</p>
+  <button type="button" (click)="upload()" [disabled]="!selectedFile || loading">
+    {{ loading ? 'Uploading...' : 'Upload document' }}
+    <span aria-hidden="true">→</span>
+  </button>
+  <p *ngIf="message" aria-live="polite" class="upload-message">{{ message }}</p>
+</section>

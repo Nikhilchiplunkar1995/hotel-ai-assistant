@@ -1,0 +1,122 @@
+.chat-container {
+  padding: 1.75rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: 0 12px 30px rgb(25 39 34 / 5%);
+
+  .section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .step-number {
+    display: grid;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  h2,
+  h3 {
+    margin: 0;
+  }
+
+  h2 {
+    color: var(--ink);
+    font-size: 1.15rem;
+  }
+
+  .section-heading p {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--ink);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  textarea {
+    display: block;
+    width: 100%;
+    min-height: 7rem;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+    padding: 0.85rem 1rem;
+    resize: vertical;
+    border: 1px solid var(--line);
+    border-radius: 0.65rem;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    line-height: 1.5;
+
+    &:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    &::placeholder {
+      color: #9aa39e;
+    }
+  }
+
+  button {
+    display: flex;
+    min-height: 2.8rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 0.7rem 1rem;
+    border: 0;
+    border-radius: 0.6rem;
+    background: var(--accent-strong);
+    color: #fff;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+    }
+  }
+
+  .error {
+    margin: 1rem 0 0;
+    color: #a3322b;
+  }
+
+  .answer-card {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.65rem;
+    background: #f9faf8;
+  }
+
+  h3 {
+    font-size: 0.9rem;
+  }
+
+  .answer {
+    margin: 0.6rem 0 0;
+    color: var(--muted);
+    line-height: 1.6;
+    white-space: pre-wrap;
+  }
+}
