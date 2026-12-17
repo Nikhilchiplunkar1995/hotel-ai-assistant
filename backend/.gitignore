@@ -3,16 +3,19 @@
 __pycache__/
 *.py[cod]
 venv/
+.venv/
 .env
 .env.*
-
-# Keep example environment configuration
 !.env.example
+
+# Python generated files
+.pytest_cache/
+.mypy_cache/
 
 # ChromaDB
 backend/chroma_db/
 
-# Uploaded documents
+# Uploaded PDFs
 backend/uploads/
 
 # Angular
